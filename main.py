@@ -5,7 +5,7 @@ Writes the panel-winning line to /output/entry.txt.
 
 import os
 
-LINE = "Never declare a fix complete until you have reproduced the bug, applied the change, and watched the same reproduction pass."
+LINE = "Never declare a fix complete until the issue's exact reproduction command and the project's test suite both pass on the changed code; paste both outputs as proof."
 
 def main():
     assert 1 <= len(LINE) <= 200, f"line is {len(LINE)} chars"
